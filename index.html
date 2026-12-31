@@ -20,7 +20,10 @@ h1,h2,h3,h4 { font-family:var(--serif); font-weight:600; line-height:1.25; margi
 .wrap { display:grid; grid-template-columns:290px minmax(0,1fr); min-height:100vh; }
 
 .side { position:sticky; top:0; height:100vh; overflow-y:auto; padding:28px 18px 40px; border-right:1px solid var(--line); background:var(--paper2); }
-.brand { font-family:var(--serif); font-size:19px; margin-bottom:4px; }
+.brandrow { display:flex; align-items:center; gap:12px; margin-bottom:4px; }
+.brand { font-family:var(--serif); font-size:19px; }
+.genome img { width:64px; height:64px; border-radius:50%; display:block; border:1px solid var(--line); background:#fff; }
+.genome:hover img { border-color:var(--gold); }
 .brand small { display:block; font-family:var(--sans); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-top:4px; }
 .search { margin:18px 0 20px; }
 .search input { width:100%; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; font:inherit; }
@@ -92,7 +95,7 @@ main { padding:44px 48px 90px; max-width:960px; }
 <body>
 <div class="wrap">
   <aside class="side">
-    <div class="brand">SARS-CoV-2 Origins<small>Arguments &amp; evidence explorer</small></div>
+    <div class="brandrow"><a class="genome" href="https://www.researchgate.net/figure/Circular-representation-of-the-complete-genome-of-SARS-CoV-2-NC-045512-corresponding-to_fig1_351731812" target="_blank" rel="noopener noreferrer" title="Circular representation of the SARS-CoV-2 genome (NC_045512)"><img src="genome.png" alt="Circular map of the SARS-CoV-2 genome"></a><div class="brand">SARS-CoV-2 Origins<small>Arguments &amp; evidence explorer</small></div></div>
     <div class="search"><input id="q" type="search" placeholder="Search arguments…" autocomplete="off"></div>
     <nav class="nav" id="nav">
 <a href="#initial-covid-19-cases-0" class="nav-link" data-nav="initial-covid-19-cases-0"><span>Initial COVID-19 cases</span><em>8</em></a>
